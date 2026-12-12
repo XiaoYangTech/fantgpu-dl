@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# 下载的驱动包（体积大，不入库）
+downloads/
+dl_check/
+*.part
+*.tar.gz
+*.exe
+*.deb
+*.rpm
+
+# 临时目录
+test_dl/
+.cache/
